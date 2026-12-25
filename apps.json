@@ -12,12 +12,21 @@
       "localizedDescription": "Tagebuch für iPad und Apple Pencil mit Kalender, Fotos und iCloud-Abgleich.",
       "iconURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/icon.png",
       "tintColor": "#1F3A66",
-      "version": "1.5.1",
-      "versionDate": "2026-12-25T23:30:23Z",
-      "versionDescription": "Schlaf und Schritte besser lesbar, gehende Figur statt Tropfen.",
-      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-1.5.1.ipa",
-      "size": 559959,
+      "version": "1.6",
+      "versionDate": "2026-12-25T23:33:56Z",
+      "versionDescription": "Workouts mit Sportsymbolen in der Datumszeile, Dauer und Strecke beim Antippen, Filter Mit Sport.",
+      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-1.6.ipa",
+      "size": 593529,
       "versions": [
+        {
+          "version": "1.6",
+          "buildVersion": "8",
+          "date": "2026-12-25T23:33:56Z",
+          "localizedDescription": "Workouts mit Sportsymbolen in der Datumszeile, Dauer und Strecke beim Antippen, Filter Mit Sport.",
+          "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-1.6.ipa",
+          "size": 593529,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.5.1",
           "buildVersion": "7",
