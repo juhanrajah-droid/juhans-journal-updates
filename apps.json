@@ -12,12 +12,21 @@
       "localizedDescription": "Tagebuch für iPad und Apple Pencil mit Kalender, Fotos und iCloud-Abgleich.",
       "iconURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/icon.png",
       "tintColor": "#1F3A66",
-      "version": "1.4",
-      "versionDate": "2026-12-25T22:57:37Z",
-      "versionDescription": "Schlaf und Schritte in der Datumszeile, Details beim Antippen, einstellbares Schrittziel, PDF-Export im Menü.",
-      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-1.4.ipa",
-      "size": 538192,
+      "version": "1.5",
+      "versionDate": "2026-12-25T23:24:26Z",
+      "versionDescription": "Health-Export einlesen (Schlaf und Schritte aller Jahre), geteilte Schlafzeiten werden vollständig angezeigt.",
+      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-1.5.ipa",
+      "size": 563593,
       "versions": [
+        {
+          "version": "1.5",
+          "buildVersion": "6",
+          "date": "2026-12-25T23:24:26Z",
+          "localizedDescription": "Health-Export einlesen (Schlaf und Schritte aller Jahre), geteilte Schlafzeiten werden vollständig angezeigt.",
+          "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-1.5.ipa",
+          "size": 563593,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.4",
           "buildVersion": "5",
