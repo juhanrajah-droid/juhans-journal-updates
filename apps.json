@@ -1,0 +1,34 @@
+{
+  "name": "Juhan's Journal",
+  "identifier": "de.juhan.journal.quelle",
+  "sourceURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/apps.json",
+  "iconURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/icon.png",
+  "apps": [
+    {
+      "name": "Juhan's Journal",
+      "bundleIdentifier": "de.juhan.journal",
+      "developerName": "Juhan",
+      "subtitle": "Handschriftliches Tagebuch für iPad",
+      "localizedDescription": "Tagebuch für iPad und Apple Pencil mit Kalender, Fotos und iCloud-Abgleich.",
+      "iconURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/icon.png",
+      "tintColor": "#1F3A66",
+      "version": "1.3",
+      "versionDate": "2026-12-25T22:41:06Z",
+      "versionDescription": "Neuer Name und neues Icon, Fotos, Titel, Stimmung, Favoriten, Jahresansicht und Filter.",
+      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-1.3.ipa",
+      "size": 466920,
+      "versions": [
+        {
+          "version": "1.3",
+          "buildVersion": "4",
+          "date": "2026-12-25T22:41:06Z",
+          "localizedDescription": "Neuer Name und neues Icon, Fotos, Titel, Stimmung, Favoriten, Jahresansicht und Filter.",
+          "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-1.3.ipa",
+          "size": 466920,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
