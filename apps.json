@@ -12,12 +12,21 @@
       "localizedDescription": "Tagebuch für iPad und Apple Pencil mit Kalender, Fotos und iCloud-Abgleich.",
       "iconURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/icon.png",
       "tintColor": "#1F3A66",
-      "version": "2.0",
-      "versionDate": "2026-12-26T14:06:17Z",
-      "versionDescription": "Papier für jeden Tag einzeln wählbar, warm-, neutral- oder kaltweiß. App jederzeit hell oder dunkel, dazu dunkle Seiten mit weißer Schrift.",
-      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-2.0.ipa",
-      "size": 960989,
+      "version": "2.1",
+      "versionDate": "2026-12-26T18:17:14Z",
+      "versionDescription": "Akku vergangener Tage ist gegen versehentliches Ändern gesperrt, mit Rückgängig. Akku direkt auf der Startseite eintragen, Balken antippen für den einzelnen Wert, Einflüsse nach „gab“ und „kostete Energie“ getrennt.",
+      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-2.1.ipa",
+      "size": 992111,
       "versions": [
+        {
+          "version": "2.1",
+          "buildVersion": "14",
+          "date": "2026-12-26T18:17:14Z",
+          "localizedDescription": "Akku vergangener Tage ist gegen versehentliches Ändern gesperrt, mit Rückgängig. Akku direkt auf der Startseite eintragen, Balken antippen für den einzelnen Wert, Einflüsse nach „gab“ und „kostete Energie“ getrennt.",
+          "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-2.1.ipa",
+          "size": 992111,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.0",
           "buildVersion": "13",
