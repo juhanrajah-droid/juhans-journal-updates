@@ -12,12 +12,21 @@
       "localizedDescription": "Tagebuch für iPad und Apple Pencil mit Kalender, Fotos und iCloud-Abgleich.",
       "iconURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/icon.png",
       "tintColor": "#1F3A66",
-      "version": "2.1",
-      "versionDate": "2026-12-26T18:17:14Z",
-      "versionDescription": "Akku vergangener Tage ist gegen versehentliches Ändern gesperrt, mit Rückgängig. Akku direkt auf der Startseite eintragen, Balken antippen für den einzelnen Wert, Einflüsse nach „gab“ und „kostete Energie“ getrennt.",
-      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-2.1.ipa",
-      "size": 992111,
+      "version": "2.2",
+      "versionDate": "2026-12-26T19:40:32Z",
+      "versionDescription": "Krank und Urlaub als Zeiträume: im Tagesfenster oder unter Energie eintragen, sichtbar auf Start, in Monat, Jahr und im Energieverlauf. Sondertage werden bei den Zusammenhängen herausgerechnet und mit normalen Tagen verglichen.",
+      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-2.2.ipa",
+      "size": 1099894,
       "versions": [
+        {
+          "version": "2.2",
+          "buildVersion": "15",
+          "date": "2026-12-26T19:40:32Z",
+          "localizedDescription": "Krank und Urlaub als Zeiträume: im Tagesfenster oder unter Energie eintragen, sichtbar auf Start, in Monat, Jahr und im Energieverlauf. Sondertage werden bei den Zusammenhängen herausgerechnet und mit normalen Tagen verglichen.",
+          "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-2.2.ipa",
+          "size": 1099894,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.1",
           "buildVersion": "14",
