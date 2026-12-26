@@ -12,12 +12,21 @@
       "localizedDescription": "Tagebuch für iPad und Apple Pencil mit Kalender, Fotos und iCloud-Abgleich.",
       "iconURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/icon.png",
       "tintColor": "#1F3A66",
-      "version": "1.8",
-      "versionDate": "2026-12-26T10:06:10Z",
-      "versionDescription": "Neue Startseite mit Begrüßung, Wetter, Schlaf und Schritten statt des Dashboards. Neue Gestaltung für alle Seiten, abends automatisch dunkel.",
-      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-1.8.ipa",
-      "size": 742983,
+      "version": "1.8.1",
+      "versionDate": "2026-12-26T10:31:15Z",
+      "versionDescription": "Gleicht 30 Sekunden nach dem Öffnen noch einmal ab, damit neue Werte aus dem Kurzbefehl sofort ankommen.",
+      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-1.8.1.ipa",
+      "size": 744537,
       "versions": [
+        {
+          "version": "1.8.1",
+          "buildVersion": "11",
+          "date": "2026-12-26T10:31:15Z",
+          "localizedDescription": "Gleicht 30 Sekunden nach dem Öffnen noch einmal ab, damit neue Werte aus dem Kurzbefehl sofort ankommen.",
+          "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-1.8.1.ipa",
+          "size": 744537,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.8",
           "buildVersion": "10",
