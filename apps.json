@@ -12,12 +12,21 @@
       "localizedDescription": "Tagebuch für iPad und Apple Pencil mit Kalender, Fotos und iCloud-Abgleich.",
       "iconURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/icon.png",
       "tintColor": "#1F3A66",
-      "version": "1.9",
-      "versionDate": "2026-12-26T12:30:59Z",
-      "versionDescription": "Bewegter Himmel passend zum Wetter. Neuer Energie-Akku auf jeder Tagesseite, Reiter Energie mit Verlauf, Vergleich mit Schlaf und Schritten und Zusammenhängen.",
-      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-1.9.ipa",
-      "size": 922699,
+      "version": "2.0",
+      "versionDate": "2026-12-26T14:06:17Z",
+      "versionDescription": "Papier für jeden Tag einzeln wählbar, warm-, neutral- oder kaltweiß. App jederzeit hell oder dunkel, dazu dunkle Seiten mit weißer Schrift.",
+      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-2.0.ipa",
+      "size": 960989,
       "versions": [
+        {
+          "version": "2.0",
+          "buildVersion": "13",
+          "date": "2026-12-26T14:06:17Z",
+          "localizedDescription": "Papier für jeden Tag einzeln wählbar, warm-, neutral- oder kaltweiß. App jederzeit hell oder dunkel, dazu dunkle Seiten mit weißer Schrift.",
+          "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-2.0.ipa",
+          "size": 960989,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.9",
           "buildVersion": "12",
