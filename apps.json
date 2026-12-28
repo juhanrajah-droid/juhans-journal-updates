@@ -157,6 +157,15 @@
       "versions": [
         {
           "version": "2.6",
+          "buildVersion": "21",
+          "date": "2026-12-28T11:01:45Z",
+          "localizedDescription": "Habits als Karten, Einträge im Querformat als Liste mit großer Seitenvorschau.",
+          "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.6-21.ipa",
+          "size": 2125918,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.6",
           "buildVersion": "19",
           "date": "2026-12-28T10:55:44Z",
           "localizedDescription": "Querformat neu geordnet: Start, Monat und Energie. Mit Beispieldaten.",
@@ -175,10 +184,10 @@
         }
       ],
       "version": "2.6",
-      "versionDate": "2026-12-28T10:55:44Z",
-      "versionDescription": "Querformat neu geordnet: Start, Monat und Energie. Mit Beispieldaten.",
-      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.6-19.ipa",
-      "size": 2058173
+      "versionDate": "2026-12-28T11:01:45Z",
+      "versionDescription": "Habits als Karten, Einträge im Querformat als Liste mit großer Seitenvorschau.",
+      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.6-21.ipa",
+      "size": 2125918
     }
   ],
   "news": []
