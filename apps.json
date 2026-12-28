@@ -165,6 +165,15 @@
       "tintColor": "#B4491F",
       "versions": [
         {
+          "version": "2.6.1",
+          "buildVersion": "23",
+          "date": "2026-12-28T11:10:11Z",
+          "localizedDescription": "Einträge zeigen nur noch Seiten mit Handschrift oder Foto.",
+          "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.6.1-23.ipa",
+          "size": 2128545,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.6",
           "buildVersion": "22",
           "date": "2026-12-28T11:07:09Z",
@@ -201,11 +210,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "2.6",
-      "versionDate": "2026-12-28T11:07:09Z",
-      "versionDescription": "Wie die echte 2.6, mit Beispieldaten.",
-      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.6-22.ipa",
-      "size": 2126342
+      "version": "2.6.1",
+      "versionDate": "2026-12-28T11:10:11Z",
+      "versionDescription": "Einträge zeigen nur noch Seiten mit Handschrift oder Foto.",
+      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.6.1-23.ipa",
+      "size": 2128545
     }
   ],
   "news": []
