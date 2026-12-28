@@ -166,6 +166,15 @@
       "versions": [
         {
           "version": "2.7",
+          "buildVersion": "25",
+          "date": "2026-12-28T11:46:50Z",
+          "localizedDescription": "Vorschau zeigt getippten Text vollständig, Umschalter mit Beschriftung, kleine Korrekturen.",
+          "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.7-25.ipa",
+          "size": 2382565,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.7",
           "buildVersion": "24",
           "date": "2026-12-28T11:33:49Z",
           "localizedDescription": "Neu: Tippen mit der Tastatur, mit Überschriften, Listen, Abhaklisten und Fotos. Einträge zeigen nur Tage mit Inhalt, die Suche findet auch Wörter im Text.",
@@ -220,10 +229,10 @@
         }
       ],
       "version": "2.7",
-      "versionDate": "2026-12-28T11:33:49Z",
-      "versionDescription": "Neu: Tippen mit der Tastatur, mit Überschriften, Listen, Abhaklisten und Fotos. Einträge zeigen nur Tage mit Inhalt, die Suche findet auch Wörter im Text.",
-      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.7-24.ipa",
-      "size": 2380081
+      "versionDate": "2026-12-28T11:46:50Z",
+      "versionDescription": "Vorschau zeigt getippten Text vollständig, Umschalter mit Beschriftung, kleine Korrekturen.",
+      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.7-25.ipa",
+      "size": 2382565
     }
   ],
   "news": []
