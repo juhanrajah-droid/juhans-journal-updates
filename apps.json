@@ -166,6 +166,15 @@
       "versions": [
         {
           "version": "2.7",
+          "buildVersion": "26",
+          "date": "2026-12-28T11:54:40Z",
+          "localizedDescription": "Die Formatleiste für Text sitzt auf dem iPad jetzt oben, direkt unter dem Datum.",
+          "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.7-26.ipa",
+          "size": 2381628,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.7",
           "buildVersion": "25",
           "date": "2026-12-28T11:46:50Z",
           "localizedDescription": "Vorschau zeigt getippten Text vollständig, Umschalter mit Beschriftung, kleine Korrekturen.",
@@ -229,10 +238,10 @@
         }
       ],
       "version": "2.7",
-      "versionDate": "2026-12-28T11:46:50Z",
-      "versionDescription": "Vorschau zeigt getippten Text vollständig, Umschalter mit Beschriftung, kleine Korrekturen.",
-      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.7-25.ipa",
-      "size": 2382565
+      "versionDate": "2026-12-28T11:54:40Z",
+      "versionDescription": "Die Formatleiste für Text sitzt auf dem iPad jetzt oben, direkt unter dem Datum.",
+      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.7-26.ipa",
+      "size": 2381628
     }
   ],
   "news": []
