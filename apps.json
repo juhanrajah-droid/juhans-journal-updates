@@ -12,12 +12,21 @@
       "localizedDescription": "Tagebuch für iPad und Apple Pencil mit Kalender, Fotos und iCloud-Abgleich.",
       "iconURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/icon.png",
       "tintColor": "#1F3A66",
-      "version": "2.6",
-      "versionDate": "2026-12-28T11:07:09Z",
-      "versionDescription": "Querformat neu geordnet: Start ohne Scrollen, ganzer Monat mit Tagesvorschau, Energie mit Verlauf daneben, Einträge als Liste mit großer Seite. Habits als Karten mit Haken für heute und Wochenstand.",
-      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-2.6.ipa",
-      "size": 1519323,
+      "version": "2.7",
+      "versionDate": "2026-12-28T12:09:28Z",
+      "versionDescription": "Neu: Tippen mit der Tastatur, wie in Apple Notizen, mit Überschriften, Listen, Abhaklisten und Fotos. Einträge zeigen nur Tage mit Inhalt, die Suche findet auch Wörter im Text.",
+      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-2.7.ipa",
+      "size": 1654203,
       "versions": [
+        {
+          "version": "2.7",
+          "buildVersion": "26",
+          "date": "2026-12-28T12:09:28Z",
+          "localizedDescription": "Neu: Tippen mit der Tastatur, wie in Apple Notizen, mit Überschriften, Listen, Abhaklisten und Fotos. Einträge zeigen nur Tage mit Inhalt, die Suche findet auch Wörter im Text.",
+          "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-2.7.ipa",
+          "size": 1654203,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.6",
           "buildVersion": "22",
