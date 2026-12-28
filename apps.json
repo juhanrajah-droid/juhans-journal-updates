@@ -136,6 +136,31 @@
           "minOSVersion": "17.0"
         }
       ]
+    },
+    {
+      "name": "Journal Test",
+      "bundleIdentifier": "de.juhan.journal.test",
+      "developerName": "Juhan",
+      "subtitle": "Testversion mit eigenen Daten",
+      "localizedDescription": "Neue Funktionen zum Ausprobieren. Hat eigene Daten und lässt das echte Journal unberührt.",
+      "iconURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/icon.png",
+      "tintColor": "#B4491F",
+      "versions": [
+        {
+          "version": "2.5",
+          "buildVersion": "18",
+          "date": "2026-12-28T10:34:41Z",
+          "localizedDescription": "Habits mit Gameplan und Rückblick. Erste Fassung für das iPhone.",
+          "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.5-18.ipa",
+          "size": 1393221,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "2.5",
+      "versionDate": "2026-12-28T10:34:41Z",
+      "versionDescription": "Habits mit Gameplan und Rückblick. Erste Fassung für das iPhone.",
+      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.5-18.ipa",
+      "size": 1393221
     }
   ],
   "news": []
