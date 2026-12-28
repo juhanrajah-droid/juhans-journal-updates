@@ -156,6 +156,15 @@
       "tintColor": "#B4491F",
       "versions": [
         {
+          "version": "2.6",
+          "buildVersion": "19",
+          "date": "2026-12-28T10:55:44Z",
+          "localizedDescription": "Querformat neu geordnet: Start, Monat und Energie. Mit Beispieldaten.",
+          "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.6-19.ipa",
+          "size": 2058173,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.5",
           "buildVersion": "18",
           "date": "2026-12-28T10:34:41Z",
@@ -165,11 +174,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "2.5",
-      "versionDate": "2026-12-28T10:34:41Z",
-      "versionDescription": "Habits mit Gameplan und Rückblick. Erste Fassung für das iPhone.",
-      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.5-18.ipa",
-      "size": 1393221
+      "version": "2.6",
+      "versionDate": "2026-12-28T10:55:44Z",
+      "versionDescription": "Querformat neu geordnet: Start, Monat und Energie. Mit Beispieldaten.",
+      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.6-19.ipa",
+      "size": 2058173
     }
   ],
   "news": []
