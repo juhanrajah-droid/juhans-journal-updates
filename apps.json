@@ -165,6 +165,15 @@
       "tintColor": "#B4491F",
       "versions": [
         {
+          "version": "2.7",
+          "buildVersion": "24",
+          "date": "2026-12-28T11:33:49Z",
+          "localizedDescription": "Neu: Tippen mit der Tastatur, mit Überschriften, Listen, Abhaklisten und Fotos. Einträge zeigen nur Tage mit Inhalt, die Suche findet auch Wörter im Text.",
+          "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.7-24.ipa",
+          "size": 2380081,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.6.1",
           "buildVersion": "23",
           "date": "2026-12-28T11:10:11Z",
@@ -210,11 +219,11 @@
           "minOSVersion": "17.0"
         }
       ],
-      "version": "2.6.1",
-      "versionDate": "2026-12-28T11:10:11Z",
-      "versionDescription": "Einträge zeigen nur noch Seiten mit Handschrift oder Foto.",
-      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.6.1-23.ipa",
-      "size": 2128545
+      "version": "2.7",
+      "versionDate": "2026-12-28T11:33:49Z",
+      "versionDescription": "Neu: Tippen mit der Tastatur, mit Überschriften, Listen, Abhaklisten und Fotos. Einträge zeigen nur Tage mit Inhalt, die Suche findet auch Wörter im Text.",
+      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.7-24.ipa",
+      "size": 2380081
     }
   ],
   "news": []
