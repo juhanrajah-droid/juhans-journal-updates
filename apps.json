@@ -12,12 +12,21 @@
       "localizedDescription": "Tagebuch für iPad und Apple Pencil mit Kalender, Fotos und iCloud-Abgleich.",
       "iconURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/icon.png",
       "tintColor": "#1F3A66",
-      "version": "2.5",
-      "versionDate": "2026-12-28T10:42:18Z",
-      "versionDescription": "Neuer Reiter Habits: Gameplan mit Standards und Extras auf Zeit, Abhaken auch auf der Startseite, dazu ein Rückblick. Spazieren zählt ab 7.000 Schritten. Erste Fassung für das iPhone.",
-      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-2.5.ipa",
-      "size": 1393369,
+      "version": "2.6",
+      "versionDate": "2026-12-28T11:07:09Z",
+      "versionDescription": "Querformat neu geordnet: Start ohne Scrollen, ganzer Monat mit Tagesvorschau, Energie mit Verlauf daneben, Einträge als Liste mit großer Seite. Habits als Karten mit Haken für heute und Wochenstand.",
+      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-2.6.ipa",
+      "size": 1519323,
       "versions": [
+        {
+          "version": "2.6",
+          "buildVersion": "22",
+          "date": "2026-12-28T11:07:09Z",
+          "localizedDescription": "Querformat neu geordnet: Start ohne Scrollen, ganzer Monat mit Tagesvorschau, Energie mit Verlauf daneben, Einträge als Liste mit großer Seite. Habits als Karten mit Haken für heute und Wochenstand.",
+          "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Juhans-Journal-2.6.ipa",
+          "size": 1519323,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.5",
           "buildVersion": "18",
@@ -157,6 +166,15 @@
       "versions": [
         {
           "version": "2.6",
+          "buildVersion": "22",
+          "date": "2026-12-28T11:07:09Z",
+          "localizedDescription": "Wie die echte 2.6, mit Beispieldaten.",
+          "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.6-22.ipa",
+          "size": 2126342,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.6",
           "buildVersion": "21",
           "date": "2026-12-28T11:01:45Z",
           "localizedDescription": "Habits als Karten, Einträge im Querformat als Liste mit großer Seitenvorschau.",
@@ -184,10 +202,10 @@
         }
       ],
       "version": "2.6",
-      "versionDate": "2026-12-28T11:01:45Z",
-      "versionDescription": "Habits als Karten, Einträge im Querformat als Liste mit großer Seitenvorschau.",
-      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.6-21.ipa",
-      "size": 2125918
+      "versionDate": "2026-12-28T11:07:09Z",
+      "versionDescription": "Wie die echte 2.6, mit Beispieldaten.",
+      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.6-22.ipa",
+      "size": 2126342
     }
   ],
   "news": []
