@@ -175,6 +175,15 @@
       "versions": [
         {
           "version": "2.8",
+          "buildVersion": "28",
+          "date": "2026-12-30T10:23:08Z",
+          "localizedDescription": "Lange Titel in der Liste auf zwei Zeilen, veraltete Gesundheitswerte setzen neuere nicht mehr zurück.",
+          "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.8-28.ipa",
+          "size": 2599662,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.8",
           "buildVersion": "27",
           "date": "2026-12-30T10:02:10Z",
           "localizedDescription": "Titel aus der ersten Zeile, auch bei Handschrift. Einträge und Monat neu im Hochformat. „An diesem Tag“ und eine Frage des Tages auf der Startseite.",
@@ -256,10 +265,10 @@
         }
       ],
       "version": "2.8",
-      "versionDate": "2026-12-30T10:02:10Z",
-      "versionDescription": "Titel aus der ersten Zeile, auch bei Handschrift. Einträge und Monat neu im Hochformat. „An diesem Tag“ und eine Frage des Tages auf der Startseite.",
-      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.8-27.ipa",
-      "size": 2599253
+      "versionDate": "2026-12-30T10:23:08Z",
+      "versionDescription": "Lange Titel in der Liste auf zwei Zeilen, veraltete Gesundheitswerte setzen neuere nicht mehr zurück.",
+      "downloadURL": "https://raw.githubusercontent.com/juhanrajah-droid/juhans-journal-updates/main/Journal-Test-2.8-28.ipa",
+      "size": 2599662
     }
   ],
   "news": []
